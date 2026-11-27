@@ -16,6 +16,8 @@ The collection currently focuses on the latest **GPT Image 2.6** ideas, with mor
 
 Filter by use case or model, search by keyword and follow examples to their original sources. Cases without a confirmed model are marked accordingly. The bilingual gallery covers animation, stickers, games, icons, image editing, commercial design and more.
 
+Explore the [GIF and motion playbook](gif-playbook.html) for sprite sheets, animated characters, product showcases, interactive pages and video workflows, with examples and an adaptable prompt.
+
 ![Gallery examples](assets/gallery-cases.png)
 
 Some examples use other model versions or additional tools. Check the original sources for model versions and the actual workflows behind GIF and SVG results.
